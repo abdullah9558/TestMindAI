@@ -27,7 +27,7 @@ public/testmind-logo.png
 *.njsproj
 *.sln
 *.sw?
--e 
 server/.env
 server/.env.local
-config.bat
+.env
+.env.local
