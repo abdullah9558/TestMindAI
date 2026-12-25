@@ -8,9 +8,9 @@
   "main": "dist/index.js",
   "type": "module",
   "scripts": {
-    "dev": "tsx watch src/index.ts",
-    "build": "tsc",
-    "start": "node dist/index.js",
+    "dev": "node init && tsx watch src/index.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/index.js",
     "migrate": "tsx src/db/migrate.ts",
     "test": "tsx --test src/**/*.test.ts"
   },
@@ -32,7 +32,7 @@
     "@types/express": "^4.17.21",
     "@types/multer": "^1.4.11",
     "@types/node": "^20.10.6",
-    "tsx": "^4.7.0",
+    "tsx": "^4.23.16",
     "typescript": "~6.0.2"
   }
 }
