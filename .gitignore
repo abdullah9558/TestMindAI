@@ -29,4 +29,3 @@ public/testmind-logo.png
 *.sw?
 server/.env
 server/.env.local
-config.bat
